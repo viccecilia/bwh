@@ -1,0 +1,58 @@
+2026-05-11 21:08:18,423 - __main__ - INFO - ============================================================
+2026-05-11 21:08:18,423 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-11 21:08:18,423 - __main__ - INFO - ============================================================
+2026-05-11 21:08:18,423 - __main__ - INFO - 硬盘标识: DISK-R008
+2026-05-11 21:08:18,424 - __main__ - INFO - 恢复目录: D:\WalletRecovery\DISK-R008
+2026-05-11 21:08:18,424 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-11 21:08:18,424 - __main__ - INFO - 扫描指定路径: tests/fake_drive
+2026-05-11 21:08:18,425 - __main__ - INFO - 开始扫描路径: tests/fake_drive
+2026-05-11 21:08:18,425 - __main__ - INFO - 开始扫描: tests/fake_drive
+2026-05-11 21:08:18,426 - __main__ - INFO - 发现: backup.aes (high) at tests/fake_drive\backup.aes
+2026-05-11 21:08:18,426 - __main__ - INFO - 发现: bitcoin.conf (high) at tests/fake_drive\bitcoin.conf
+2026-05-11 21:08:18,426 - __main__ - INFO - 发现: default_wallet.wallet (critical) at tests/fake_drive\default_wallet.wallet
+2026-05-11 21:08:18,427 - __main__ - INFO - 发现: wallet.key (critical) at tests/fake_drive\MultiBit\wallet.key
+2026-05-11 21:08:18,427 - __main__ - INFO - 发现: privatekey.txt (critical) at tests/fake_drive\privatekey.txt
+2026-05-11 21:08:18,427 - __main__ - INFO - 发现: seed_backup.txt (high) at tests/fake_drive\seed_backup.txt
+2026-05-11 21:08:18,428 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Bitcoin\wallet.dat
+2026-05-11 21:08:18,428 - __main__ - INFO - 发现: wallets (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Electrum\wallets
+2026-05-11 21:08:18,429 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\wallet.dat
+2026-05-11 21:08:18,429 - __main__ - INFO - 扫描完成 - 文件数: 9, 跳过: 0, 错误: 0
+2026-05-11 21:08:18,430 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\backup.aes -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive\backup.aes
+2026-05-11 21:08:18,431 - __main__ - INFO - 备份记录已创建: backup.aes
+2026-05-11 21:08:18,432 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\bitcoin.conf -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive\bitcoin.conf
+2026-05-11 21:08:18,432 - __main__ - INFO - 备份记录已创建: bitcoin.conf
+2026-05-11 21:08:18,434 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\default_wallet.wallet -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive\default_wallet.wallet
+2026-05-11 21:08:18,434 - __main__ - INFO - 备份记录已创建: default_wallet.wallet
+2026-05-11 21:08:18,436 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\MultiBit\wallet.key -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive_MultiBit\wallet.key
+2026-05-11 21:08:18,436 - __main__ - INFO - 备份记录已创建: wallet.key
+2026-05-11 21:08:18,438 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\privatekey.txt -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive\privatekey.txt
+2026-05-11 21:08:18,439 - __main__ - INFO - 备份记录已创建: privatekey.txt
+2026-05-11 21:08:18,440 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\seed_backup.txt -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive\seed_backup.txt
+2026-05-11 21:08:18,441 - __main__ - INFO - 备份记录已创建: seed_backup.txt
+2026-05-11 21:08:18,443 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\Users\test_user\AppData\Roaming\Bitcoin\wallet.dat -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive_Users_test_user_AppData_Roaming_Bitcoin\wallet.dat
+2026-05-11 21:08:18,443 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-11 21:08:18,444 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\Users\test_user\AppData\Roaming\Electrum\wallets -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive_Users_test_user_AppData_Roaming_Electrum\wallets
+2026-05-11 21:08:18,445 - __main__ - INFO - 备份记录已创建: wallets
+2026-05-11 21:08:18,446 - __main__ - INFO - 已复制（非剪切）: tests/fake_drive\wallet.dat -> D:\WalletRecovery\DISK-R008\tests/fake_drive_20260511_210818\tests/fake_drive\wallet.dat
+2026-05-11 21:08:18,446 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-11 21:08:18,446 - __main__ - INFO - 备份完成: 成功 9, 失败 0
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: backup.aes
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: bitcoin.conf
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: default_wallet.wallet
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: wallet.key
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: privatekey.txt
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: seed_backup.txt
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: wallets
+2026-05-11 21:08:18,447 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-11 21:08:18,447 - __main__ - INFO - 迁移计划最终化 - 9 个钱包
+2026-05-11 21:08:18,448 - __main__ - INFO - 迁移计划已保存: ./runtime/results\DISK_DISK-R008_migration_plan.json
+2026-05-11 21:08:18,448 - __main__ - INFO - 存在需要人工核实的钱包，已通知前端进行人工确认
+2026-05-11 21:08:18,448 - __main__ - INFO - 报告最终化 - 发现 9 个文件
+2026-05-11 21:08:18,449 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_DISK-R008_report.json
+2026-05-11 21:08:18,449 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_DISK-R008_report.json
+2026-05-11 21:08:18,450 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_DISK-R008_report.html
+2026-05-11 21:08:18,450 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_DISK-R008_report.html
+2026-05-11 21:08:18,450 - __main__ - INFO - 清单已保存: ./runtime/results\DISK_DISK-R008_manifest.json
+2026-05-11 21:08:18,450 - __main__ - INFO - 扫描流程完成
+2026-05-11 21:08:18,450 - __main__ - INFO - ============================================================

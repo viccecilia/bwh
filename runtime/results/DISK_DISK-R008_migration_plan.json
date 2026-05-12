@@ -1,0 +1,253 @@
+{
+  "version": "1.0",
+  "generated_time": "2026-05-11T21:08:18.424682",
+  "security_notes": [
+    "⚠️ 此计划仅用于建议，所有操作需要手动审查",
+    "⚠️ 不要在互联网连接的设备上打开私钥",
+    "⚠️ 建议使用冷钱包或硬件钱包",
+    "⚠️ 自动广播已禁用（需要手动验证）",
+    "⚠️ 自动转账已禁用（需要手动确认）"
+  ],
+  "wallets": [
+    {
+      "wallet_file": "tests/fake_drive\\default_wallet.wallet",
+      "filename": "default_wallet.wallet",
+      "wallet_type": "Electrum",
+      "risk_level": "critical",
+      "file_size_bytes": 81,
+      "discovered_time": "2026-05-11T21:08:18.426577",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 下载 Electrum 应用（验证签名）",
+        "2. 在离线设备上安装",
+        "3. 通过\"打开钱包\"导入备份的 .wallet 文件",
+        "4. 输入密码（如果有）",
+        "5. 查看地址和交易历史"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": true
+    },
+    {
+      "wallet_file": "tests/fake_drive\\MultiBit\\wallet.key",
+      "filename": "wallet.key",
+      "wallet_type": "MultiBit",
+      "risk_level": "critical",
+      "file_size_bytes": 69,
+      "discovered_time": "2026-05-11T21:08:18.427574",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 下载 MultiBit（注意：已不再维护，使用需谨慎）",
+        "2. 将备份文件放入 MultiBit 数据目录",
+        "3. 启动 MultiBit",
+        "4. 导入备份的密钥或钱包",
+        "5. 考虑迁移到现代钱包"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": true
+    },
+    {
+      "wallet_file": "tests/fake_drive\\privatekey.txt",
+      "filename": "privatekey.txt",
+      "wallet_type": "Private Key Files",
+      "risk_level": "critical",
+      "file_size_bytes": 158,
+      "discovered_time": "2026-05-11T21:08:18.427574",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 在离线计算机上工作",
+        "2. 验证密钥格式（WIF、Hex 等）",
+        "3. 使用标准比特币库导入密钥",
+        "4. 导出相应的公钥和地址",
+        "5. 验证地址是否匹配已知的钱包"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": false
+    },
+    {
+      "wallet_file": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Bitcoin\\wallet.dat",
+      "filename": "wallet.dat",
+      "wallet_type": "Bitcoin Core",
+      "risk_level": "critical",
+      "file_size_bytes": 23,
+      "discovered_time": "2026-05-11T21:08:18.428572",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 在离线计算机上安装 Bitcoin Core",
+        "2. 将备份的 wallet.dat 放入数据目录",
+        "3. 启动 Bitcoin Core 并等待同步",
+        "4. 使用 RPC 或图形界面查看地址和余额",
+        "5. 检查恢复密钥（如果已加密）"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": true
+    },
+    {
+      "wallet_file": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Electrum\\wallets",
+      "filename": "wallets",
+      "wallet_type": "Electrum",
+      "risk_level": "critical",
+      "file_size_bytes": 27,
+      "discovered_time": "2026-05-11T21:08:18.428572",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 下载 Electrum 应用（验证签名）",
+        "2. 在离线设备上安装",
+        "3. 通过\"打开钱包\"导入备份的 .wallet 文件",
+        "4. 输入密码（如果有）",
+        "5. 查看地址和交易历史"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": true
+    },
+    {
+      "wallet_file": "tests/fake_drive\\wallet.dat",
+      "filename": "wallet.dat",
+      "wallet_type": "Bitcoin Core",
+      "risk_level": "critical",
+      "file_size_bytes": 21,
+      "discovered_time": "2026-05-11T21:08:18.429569",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 在离线计算机上安装 Bitcoin Core",
+        "2. 将备份的 wallet.dat 放入数据目录",
+        "3. 启动 Bitcoin Core 并等待同步",
+        "4. 使用 RPC 或图形界面查看地址和余额",
+        "5. 检查恢复密钥（如果已加密）"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": true
+    },
+    {
+      "wallet_file": "tests/fake_drive\\backup.aes",
+      "filename": "backup.aes",
+      "wallet_type": "Encrypted Backups",
+      "risk_level": "high",
+      "file_size_bytes": 108,
+      "discovered_time": "2026-05-11T21:08:18.426577",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 1,
+      "recovery_steps": [
+        "1. 识别钱包文件格式",
+        "2. 选择适当的恢复工具",
+        "3. 在离线设备上执行恢复",
+        "4. 验证地址和余额",
+        "5. 计划后续的资金转移"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": false
+    },
+    {
+      "wallet_file": "tests/fake_drive\\bitcoin.conf",
+      "filename": "bitcoin.conf",
+      "wallet_type": "Bitcoin Configuration",
+      "risk_level": "high",
+      "file_size_bytes": 107,
+      "discovered_time": "2026-05-11T21:08:18.426577",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 1,
+      "recovery_steps": [
+        "1. 识别钱包文件格式",
+        "2. 选择适当的恢复工具",
+        "3. 在离线设备上执行恢复",
+        "4. 验证地址和余额",
+        "5. 计划后续的资金转移"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": false
+    },
+    {
+      "wallet_file": "tests/fake_drive\\seed_backup.txt",
+      "filename": "seed_backup.txt",
+      "wallet_type": "Seed/Mnemonic Backups",
+      "risk_level": "high",
+      "file_size_bytes": 233,
+      "discovered_time": "2026-05-11T21:08:18.427574",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 1,
+      "recovery_steps": [
+        "1. 识别钱包文件格式",
+        "2. 选择适当的恢复工具",
+        "3. 在离线设备上执行恢复",
+        "4. 验证地址和余额",
+        "5. 计划后续的资金转移"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": false
+    }
+  ],
+  "next_steps": [
+    {
+      "priority": 0,
+      "step": "审查扫描报告",
+      "timestamp": "2026-05-11T21:08:18.447091"
+    },
+    {
+      "priority": 1,
+      "step": "在离线设备上验证备份文件",
+      "timestamp": "2026-05-11T21:08:18.447091"
+    },
+    {
+      "priority": 2,
+      "step": "根据钱包类型选择恢复工具",
+      "timestamp": "2026-05-11T21:08:18.447091"
+    },
+    {
+      "priority": 3,
+      "step": "在冷环境中执行恢复",
+      "timestamp": "2026-05-11T21:08:18.447091"
+    },
+    {
+      "priority": 4,
+      "step": "验证恢复的地址和余额",
+      "timestamp": "2026-05-11T21:08:18.447091"
+    }
+  ],
+  "summary": {
+    "total_wallets": 9,
+    "critical_wallets": 6,
+    "high_risk_wallets": 3,
+    "requires_password": 5
+  }
+}

@@ -1,0 +1,5 @@
+# Bitcoin Private Key Backup
+# DO NOT SHARE!
+# Private Key (WIF): L1uyy...xyz
+# Public Address: 1A1z7agoat2Pt7pncVCVYaw6DqwMiP337D
+# Created: 2024-01-01

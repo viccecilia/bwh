@@ -1,0 +1,27 @@
+{
+  "scan_info": {
+    "start_time": "2026-05-11T14:33:17.871247",
+    "scan_mode": "fast",
+    "drives_scanned": []
+  },
+  "statistics": {
+    "total_findings": 0,
+    "critical_count": 0,
+    "high_count": 0,
+    "medium_count": 0,
+    "low_count": 0,
+    "total_size_bytes": 0,
+    "total_size_mb": 0.0,
+    "scan_complete_time": "2026-05-11T14:33:18.285887"
+  },
+  "findings": [],
+  "backup_info": {
+    "backed_up_count": 0,
+    "backup_records": [],
+    "total_backed_up": 0,
+    "total_size_bytes": 0,
+    "total_size_mb": 0.0,
+    "critical_files": 0,
+    "high_files": 0
+  }
+}

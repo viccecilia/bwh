@@ -1,0 +1,95 @@
+# BTC Wallet Hunter v1 - Configuration
+# 快速扫描配置文件
+
+# 扫描配置
+scan:
+  # 优先扫描的路径 (Windows)
+  priority_paths:
+    - 'C:\Users\*\AppData\Roaming\Bitcoin'
+    - 'C:\Users\*\AppData\Roaming\Electrum'
+    - 'C:\Users\*\AppData\Roaming\MultiBit'
+    - 'C:\Users\*\AppData\Local\Bitcoin'
+    - 'C:\Documents and Settings\*\Application Data\Bitcoin'
+    - 'C:\Documents and Settings\*\Local Settings\Application Data\Bitcoin'
+  
+  # 钱包文件特征
+  wallet_signatures:
+    filenames:
+      - 'wallet.dat'
+      - '*.wallet'
+      - '*.key'
+      - 'bitcoin.conf'
+      - 'electrum'
+      - 'multibit'
+      - 'privatekey.txt'
+      - 'seed.txt'
+      - 'mnemonic.txt'
+      - 'backup.aes'
+      - 'wallet.aes'
+    
+    patterns:
+      - 'wallet'
+      - 'key'
+      - 'seed'
+      - 'mnemonic'
+      - 'privkey'
+      - 'private'
+      - 'bitcoin'
+      - 'btc'
+      - 'electrum'
+      - 'multibit'
+  
+  # 风险等级定义
+  risk_levels:
+    critical: ['wallet.dat', '*.wallet', 'privatekey']
+    high: ['bitcoin.conf', '*.key', 'seed']
+    medium: ['mnemonic', 'backup']
+    low: ['electrum', 'multibit']
+
+# 备份配置
+backup:
+  # 恢复钱包存储目录
+  recovery_dir: './recovered_wallets'
+  # 启用自动备份
+  auto_backup: true
+  # 备份验证方式
+  verify_method: 'sha256'
+
+# 报告配置
+report:
+  # 结果输出目录
+  results_dir: './runtime/results'
+  # 生成HTML报告
+  generate_html: true
+  # 生成JSON报告
+  generate_json: true
+  # 报告模板
+  html_template: './report/templates/report_template.html'
+
+# 迁移计划配置
+migration:
+  # 迁移计划文件
+  plan_file: './runtime/results/migration_plan.json'
+  # 自动广播交易 (禁用)
+  auto_broadcast: false
+  # 自动转账 (禁用)
+  auto_transfer: false
+
+# 安全配置
+security:
+  # 只读扫描模式
+  read_only: true
+  # 不修改源文件
+  preserve_source: true
+  # 不写入扫描盘
+  no_write_target: true
+  # 不删除文件
+  preserve_files: true
+  # 不联网查询
+  no_online_check: true
+
+# 日志配置
+logging:
+  level: 'INFO'
+  log_file: './runtime/results/scan.log'
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'

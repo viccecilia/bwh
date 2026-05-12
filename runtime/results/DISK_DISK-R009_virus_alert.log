@@ -1,0 +1,8 @@
+[2026-05-12T21:16:41.869503] 发现需要人工处理的钱包:
+{"filename": "wallet.dat", "wallet_type": "Dogecoin Core", "risk_level": "critical", "wallet_file": "d:\\Daitora\\btc_wallet_hunter\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat"}
+{"filename": "wallet.dat", "wallet_type": "Litecoin Core", "risk_level": "critical", "wallet_file": "d:\\Daitora\\btc_wallet_hunter\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat"}
+{"filename": "keystore_UTC--2026-05-12.json", "wallet_type": "Bitcoin Core", "risk_level": "high", "wallet_file": "d:\\Daitora\\btc_wallet_hunter\\tests\\test_extra_coins\\keystore_UTC--2026-05-12.json"}
+[2026-05-13T06:53:32.337763] 发现需要人工处理的钱包:
+{"filename": "wallet.dat", "wallet_type": "Dogecoin Core", "risk_level": "critical", "wallet_file": "d:\\Daitora\\btc_wallet_hunter\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat"}
+{"filename": "wallet.dat", "wallet_type": "Litecoin Core", "risk_level": "critical", "wallet_file": "d:\\Daitora\\btc_wallet_hunter\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat"}
+{"filename": "keystore_UTC--2026-05-12.json", "wallet_type": "Bitcoin Core", "risk_level": "high", "wallet_file": "d:\\Daitora\\btc_wallet_hunter\\tests\\test_extra_coins\\keystore_UTC--2026-05-12.json"}

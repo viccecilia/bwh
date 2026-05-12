@@ -1,0 +1,8 @@
+# Bitcoin Wallet Seed Backup
+# WARNING: KEEP THIS SECRET!
+
+Seed Phrase (12 words):
+abandon ability able about above absent absorb abstract abstract abstract abstract abstract
+
+BIP39 Seed Hex:
+00000000000000000000000000000000

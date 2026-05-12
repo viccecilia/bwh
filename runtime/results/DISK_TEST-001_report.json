@@ -1,0 +1,155 @@
+{
+  "scan_info": {
+    "start_time": "2026-05-10T19:39:55.554751",
+    "scan_mode": "fast",
+    "drives_scanned": []
+  },
+  "statistics": {
+    "total_findings": 9,
+    "critical_count": 6,
+    "high_count": 3,
+    "medium_count": 0,
+    "low_count": 0,
+    "total_size_bytes": 827,
+    "total_size_mb": 0.0,
+    "scan_complete_time": "2026-05-10T19:39:55.561760"
+  },
+  "findings": [
+    {
+      "filename": "backup.aes",
+      "filepath": "tests/fake_drive\\backup.aes",
+      "file_size_bytes": 108,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Encrypted Backups",
+      "found_time": "2026-05-10T19:39:55.555776",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "bitcoin.conf",
+      "filepath": "tests/fake_drive\\bitcoin.conf",
+      "file_size_bytes": 107,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Bitcoin Configuration",
+      "found_time": "2026-05-10T19:39:55.556774",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "default_wallet.wallet",
+      "filepath": "tests/fake_drive\\default_wallet.wallet",
+      "file_size_bytes": 81,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Electrum",
+      "found_time": "2026-05-10T19:39:55.556774",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallet.key",
+      "filepath": "tests/fake_drive\\MultiBit\\wallet.key",
+      "file_size_bytes": 69,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "MultiBit",
+      "found_time": "2026-05-10T19:39:55.557743",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "privatekey.txt",
+      "filepath": "tests/fake_drive\\privatekey.txt",
+      "file_size_bytes": 158,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Private Key Files",
+      "found_time": "2026-05-10T19:39:55.557743",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "seed_backup.txt",
+      "filepath": "tests/fake_drive\\seed_backup.txt",
+      "file_size_bytes": 233,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Seed/Mnemonic Backups",
+      "found_time": "2026-05-10T19:39:55.557743",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Bitcoin\\wallet.dat",
+      "file_size_bytes": 23,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Bitcoin Core",
+      "found_time": "2026-05-10T19:39:55.559766",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallets",
+      "filepath": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Electrum\\wallets",
+      "file_size_bytes": 27,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Electrum",
+      "found_time": "2026-05-10T19:39:55.559766",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "tests/fake_drive\\wallet.dat",
+      "file_size_bytes": 21,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Bitcoin Core",
+      "found_time": "2026-05-10T19:39:55.559766",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    }
+  ],
+  "backup_info": {
+    "backed_up_count": 0,
+    "backup_records": []
+  }
+}

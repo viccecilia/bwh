@@ -1,0 +1,237 @@
+2026-05-10 10:34:41,716 - __main__ - INFO - ============================================================
+2026-05-10 10:34:41,716 - __main__ - INFO - BTC Wallet Hunter v1 ����
+2026-05-10 10:34:41,716 - __main__ - INFO - ============================================================
+2026-05-10 10:34:41,717 - __main__ - INFO - �ָ�Ŀ¼: ./recovered_wallets
+2026-05-10 10:34:41,717 - __main__ - INFO - ���Ŀ¼: ./runtime/results
+2026-05-10 10:35:02,965 - __main__ - INFO - ============================================================
+2026-05-10 10:35:02,965 - __main__ - INFO - BTC Wallet Hunter v1 ����
+2026-05-10 10:35:02,966 - __main__ - INFO - ============================================================
+2026-05-10 10:35:02,966 - __main__ - INFO - �ָ�Ŀ¼: ./recovered_wallets
+2026-05-10 10:35:02,966 - __main__ - INFO - ���Ŀ¼: ./runtime/results
+2026-05-10 10:35:02,967 - __main__ - INFO - ɨ��ָ��·��: tests/fake_drive
+2026-05-10 10:35:02,967 - __main__ - INFO - ��ʼɨ��·��: tests/fake_drive
+2026-05-10 10:35:02,967 - __main__ - INFO - ��ʼɨ��: tests/fake_drive
+2026-05-10 10:35:02,968 - __main__ - INFO - ����: backup.aes (high) at tests/fake_drive\backup.aes
+2026-05-10 10:35:02,969 - __main__ - INFO - ����: default_wallet.wallet (critical) at tests/fake_drive\default_wallet.wallet
+2026-05-10 10:35:02,969 - __main__ - INFO - ����: wallet.key (critical) at tests/fake_drive\MultiBit\wallet.key
+2026-05-10 10:35:02,969 - __main__ - INFO - ����: privatekey.txt (critical) at tests/fake_drive\privatekey.txt
+2026-05-10 10:35:02,969 - __main__ - INFO - ����: seed_backup.txt (high) at tests/fake_drive\seed_backup.txt
+2026-05-10 10:35:02,971 - __main__ - INFO - ɨ����� - �ļ���: 9, ����: 0, ����: 0
+2026-05-10 10:35:02,973 - __main__ - INFO - �����ļ�: tests/fake_drive\backup.aes -> ./recovered_wallets\tests/fake_drive_20260510_103502\tests/fake_drive\backup.aes
+2026-05-10 10:35:02,973 - __main__ - INFO - ���ݼ�¼�Ѵ���: backup.aes
+2026-05-10 10:35:02,974 - __main__ - INFO - �����ļ�: tests/fake_drive\default_wallet.wallet -> ./recovered_wallets\tests/fake_drive_20260510_103502\tests/fake_drive\default_wallet.wallet
+2026-05-10 10:35:02,975 - __main__ - INFO - ���ݼ�¼�Ѵ���: default_wallet.wallet
+2026-05-10 10:35:02,976 - __main__ - INFO - �����ļ�: tests/fake_drive\MultiBit\wallet.key -> ./recovered_wallets\tests/fake_drive_20260510_103502\tests/fake_drive_MultiBit\wallet.key
+2026-05-10 10:35:02,977 - __main__ - INFO - ���ݼ�¼�Ѵ���: wallet.key
+2026-05-10 10:35:02,978 - __main__ - INFO - �����ļ�: tests/fake_drive\privatekey.txt -> ./recovered_wallets\tests/fake_drive_20260510_103502\tests/fake_drive\privatekey.txt
+2026-05-10 10:35:02,979 - __main__ - INFO - ���ݼ�¼�Ѵ���: privatekey.txt
+2026-05-10 10:35:02,980 - __main__ - INFO - �����ļ�: tests/fake_drive\seed_backup.txt -> ./recovered_wallets\tests/fake_drive_20260510_103502\tests/fake_drive\seed_backup.txt
+2026-05-10 10:35:02,981 - __main__ - INFO - ���ݼ�¼�Ѵ���: seed_backup.txt
+2026-05-10 10:35:02,981 - __main__ - INFO - �������: �ɹ� 5, ʧ�� 0
+2026-05-10 10:35:02,981 - __main__ - INFO - ����Ǯ���ƻ�: backup.aes
+2026-05-10 10:35:02,982 - __main__ - INFO - ����Ǯ���ƻ�: default_wallet.wallet
+2026-05-10 10:35:02,982 - __main__ - INFO - ����Ǯ���ƻ�: wallet.key
+2026-05-10 10:35:02,982 - __main__ - INFO - ����Ǯ���ƻ�: privatekey.txt
+2026-05-10 10:35:02,982 - __main__ - INFO - ����Ǯ���ƻ�: seed_backup.txt
+2026-05-10 10:35:02,982 - __main__ - INFO - Ǩ�Ƽƻ����ջ� - 5 ��Ǯ��
+2026-05-10 10:35:02,983 - __main__ - INFO - Ǩ�Ƽƻ��ѱ���: ./runtime/results/migration_plan.json
+2026-05-10 10:35:02,983 - __main__ - INFO - �������ջ� - ���� 5 ���ļ�
+2026-05-10 10:35:02,984 - __main__ - INFO - JSON ����������: ./runtime/results\report.json
+2026-05-10 10:35:02,987 - __main__ - INFO - HTML ����������: ./runtime/results\report.html
+2026-05-10 10:35:02,988 - __main__ - INFO - �嵥�ѱ���: ./runtime/results\manifest.json
+2026-05-10 10:35:02,988 - __main__ - INFO - BTC Wallet Hunter v1 ִ�����
+2026-05-10 10:35:02,988 - __main__ - INFO - ============================================================
+2026-05-10 10:48:46,279 - __main__ - INFO - ============================================================
+2026-05-10 10:48:46,279 - __main__ - INFO - BTC Wallet Hunter v1 启动
+2026-05-10 10:48:46,279 - __main__ - INFO - ============================================================
+2026-05-10 10:48:46,280 - __main__ - INFO - 恢复目录: ./recovered_wallets
+2026-05-10 10:48:46,280 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-10 10:48:46,281 - __main__ - INFO - 扫描指定路径: tests/fake_drive
+2026-05-10 10:48:46,281 - __main__ - INFO - 开始扫描路径: tests/fake_drive
+2026-05-10 10:48:46,281 - __main__ - INFO - 开始扫描: tests/fake_drive
+2026-05-10 10:48:46,282 - __main__ - INFO - 发现: backup.aes (high) at tests/fake_drive\backup.aes
+2026-05-10 10:48:46,282 - __main__ - INFO - 发现: bitcoin.conf (high) at tests/fake_drive\bitcoin.conf
+2026-05-10 10:48:46,283 - __main__ - INFO - 发现: default_wallet.wallet (critical) at tests/fake_drive\default_wallet.wallet
+2026-05-10 10:48:46,283 - __main__ - INFO - 发现: wallet.key (critical) at tests/fake_drive\MultiBit\wallet.key
+2026-05-10 10:48:46,284 - __main__ - INFO - 发现: privatekey.txt (critical) at tests/fake_drive\privatekey.txt
+2026-05-10 10:48:46,284 - __main__ - INFO - 发现: seed_backup.txt (high) at tests/fake_drive\seed_backup.txt
+2026-05-10 10:48:46,287 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Bitcoin\wallet.dat
+2026-05-10 10:48:46,288 - __main__ - INFO - 发现: wallets (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Electrum\wallets
+2026-05-10 10:48:46,288 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\wallet.dat
+2026-05-10 10:48:46,288 - __main__ - INFO - 扫描完成 - 文件数: 9, 跳过: 0, 错误: 0
+2026-05-10 10:48:46,290 - __main__ - INFO - 备份文件: tests/fake_drive\backup.aes -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive\backup.aes
+2026-05-10 10:48:46,290 - __main__ - INFO - 备份记录已创建: backup.aes
+2026-05-10 10:48:46,292 - __main__ - INFO - 备份文件: tests/fake_drive\bitcoin.conf -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive\bitcoin.conf
+2026-05-10 10:48:46,292 - __main__ - INFO - 备份记录已创建: bitcoin.conf
+2026-05-10 10:48:46,294 - __main__ - INFO - 备份文件: tests/fake_drive\default_wallet.wallet -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive\default_wallet.wallet
+2026-05-10 10:48:46,295 - __main__ - INFO - 备份记录已创建: default_wallet.wallet
+2026-05-10 10:48:46,296 - __main__ - INFO - 备份文件: tests/fake_drive\MultiBit\wallet.key -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive_MultiBit\wallet.key
+2026-05-10 10:48:46,296 - __main__ - INFO - 备份记录已创建: wallet.key
+2026-05-10 10:48:46,298 - __main__ - INFO - 备份文件: tests/fake_drive\privatekey.txt -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive\privatekey.txt
+2026-05-10 10:48:46,298 - __main__ - INFO - 备份记录已创建: privatekey.txt
+2026-05-10 10:48:46,300 - __main__ - INFO - 备份文件: tests/fake_drive\seed_backup.txt -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive\seed_backup.txt
+2026-05-10 10:48:46,300 - __main__ - INFO - 备份记录已创建: seed_backup.txt
+2026-05-10 10:48:46,302 - __main__ - INFO - 备份文件: tests/fake_drive\Users\test_user\AppData\Roaming\Bitcoin\wallet.dat -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive_Users_test_user_AppData_Roaming_Bitcoin\wallet.dat
+2026-05-10 10:48:46,303 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-10 10:48:46,305 - __main__ - INFO - 备份文件: tests/fake_drive\Users\test_user\AppData\Roaming\Electrum\wallets -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive_Users_test_user_AppData_Roaming_Electrum\wallets
+2026-05-10 10:48:46,306 - __main__ - INFO - 备份记录已创建: wallets
+2026-05-10 10:48:46,307 - __main__ - INFO - 备份文件: tests/fake_drive\wallet.dat -> ./recovered_wallets\tests/fake_drive_20260510_104846\tests/fake_drive\wallet.dat
+2026-05-10 10:48:46,308 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-10 10:48:46,308 - __main__ - INFO - 备份完成: 成功 9, 失败 0
+2026-05-10 10:48:46,309 - __main__ - INFO - 添加钱包计划: backup.aes
+2026-05-10 10:48:46,309 - __main__ - INFO - 添加钱包计划: bitcoin.conf
+2026-05-10 10:48:46,309 - __main__ - INFO - 添加钱包计划: default_wallet.wallet
+2026-05-10 10:48:46,309 - __main__ - INFO - 添加钱包计划: wallet.key
+2026-05-10 10:48:46,309 - __main__ - INFO - 添加钱包计划: privatekey.txt
+2026-05-10 10:48:46,309 - __main__ - INFO - 添加钱包计划: seed_backup.txt
+2026-05-10 10:48:46,310 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-10 10:48:46,310 - __main__ - INFO - 添加钱包计划: wallets
+2026-05-10 10:48:46,310 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-10 10:48:46,310 - __main__ - INFO - 迁移计划最终化 - 9 个钱包
+2026-05-10 10:48:46,311 - __main__ - INFO - 迁移计划已保存: ./runtime/results/migration_plan.json
+2026-05-10 10:48:46,311 - __main__ - INFO - 报告最终化 - 发现 9 个文件
+2026-05-10 10:48:46,312 - __main__ - INFO - JSON 报告已生成: ./runtime/results\report.json
+2026-05-10 10:48:46,312 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\report.json
+2026-05-10 10:48:46,313 - __main__ - INFO - HTML 报告已生成: ./runtime/results\report.html
+2026-05-10 10:48:46,313 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\report.html
+2026-05-10 10:48:46,314 - __main__ - INFO - 清单已保存: ./runtime/results\manifest.json
+2026-05-10 10:48:46,314 - __main__ - INFO - BTC Wallet Hunter v1 执行完成
+2026-05-10 10:48:46,314 - __main__ - INFO - ============================================================
+2026-05-11 19:54:22,716 - __main__ - INFO - ============================================================
+2026-05-11 19:54:22,738 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-11 19:54:22,738 - __main__ - INFO - ============================================================
+2026-05-11 19:54:22,738 - __main__ - INFO - 🔄 干运行模式 - 仅列出文件，不执行备份
+2026-05-11 19:54:22,739 - __main__ - INFO - 恢复目录: ./recovered_wallets
+2026-05-11 19:54:22,739 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-11 19:54:22,739 - __main__ - INFO - 扫描指定路径: tests/fake_drive
+2026-05-11 19:54:22,740 - __main__ - INFO - 开始扫描路径: tests/fake_drive
+2026-05-11 19:54:22,740 - __main__ - INFO - 开始扫描: tests/fake_drive
+2026-05-11 19:54:22,741 - __main__ - INFO - 发现: backup.aes (high) at tests/fake_drive\backup.aes
+2026-05-11 19:54:22,741 - __main__ - INFO - 发现: bitcoin.conf (high) at tests/fake_drive\bitcoin.conf
+2026-05-11 19:54:22,742 - __main__ - INFO - 发现: default_wallet.wallet (critical) at tests/fake_drive\default_wallet.wallet
+2026-05-11 19:54:22,742 - __main__ - INFO - 发现: wallet.key (critical) at tests/fake_drive\MultiBit\wallet.key
+2026-05-11 19:54:22,743 - __main__ - INFO - 发现: privatekey.txt (critical) at tests/fake_drive\privatekey.txt
+2026-05-11 19:54:22,743 - __main__ - INFO - 发现: seed_backup.txt (high) at tests/fake_drive\seed_backup.txt
+2026-05-11 19:54:22,744 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Bitcoin\wallet.dat
+2026-05-11 19:54:22,746 - __main__ - INFO - 发现: wallets (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Electrum\wallets
+2026-05-11 19:54:22,748 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\wallet.dat
+2026-05-11 19:54:22,749 - __main__ - INFO - 扫描完成 - 文件数: 9, 跳过: 0, 错误: 0
+2026-05-11 19:54:22,755 - __main__ - INFO - 干运行模式：跳过迁移计划生成
+2026-05-11 19:54:22,755 - __main__ - INFO - 报告最终化 - 发现 9 个文件
+2026-05-11 19:54:22,763 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_report.json
+2026-05-11 19:54:22,764 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_report.json
+2026-05-11 19:54:22,765 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_report.html
+2026-05-11 19:54:22,765 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_report.html
+2026-05-11 19:54:22,765 - __main__ - INFO - 扫描流程完成
+2026-05-11 19:54:22,766 - __main__ - INFO - ============================================================
+2026-05-12 19:17:12,528 - __main__ - INFO - ============================================================
+2026-05-12 19:17:12,530 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-12 19:17:12,530 - __main__ - INFO - ============================================================
+2026-05-12 19:17:12,530 - __main__ - INFO - 🔄 干运行模式 - 仅列出文件，不执行备份
+2026-05-12 19:17:12,530 - __main__ - INFO - 恢复目录: ./recovered_wallets
+2026-05-12 19:17:12,531 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-12 19:17:12,531 - __main__ - INFO - 扫描指定路径: tests/fake_drive
+2026-05-12 19:17:12,531 - __main__ - INFO - 开始扫描路径: tests/fake_drive
+2026-05-12 19:17:12,532 - __main__ - INFO - 开始扫描: tests/fake_drive
+2026-05-12 19:17:12,533 - __main__ - INFO - 发现: backup.aes (high) at tests/fake_drive\backup.aes
+2026-05-12 19:17:12,533 - __main__ - INFO - 发现: bitcoin.conf (high) at tests/fake_drive\bitcoin.conf
+2026-05-12 19:17:12,533 - __main__ - INFO - 发现: default_wallet.wallet (critical) at tests/fake_drive\default_wallet.wallet
+2026-05-12 19:17:12,534 - __main__ - INFO - 发现: wallet.key (critical) at tests/fake_drive\MultiBit\wallet.key
+2026-05-12 19:17:12,536 - __main__ - INFO - 发现: privatekey.txt (critical) at tests/fake_drive\privatekey.txt
+2026-05-12 19:17:12,536 - __main__ - INFO - 发现: seed_backup.txt (high) at tests/fake_drive\seed_backup.txt
+2026-05-12 19:17:12,537 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Bitcoin\wallet.dat
+2026-05-12 19:17:12,538 - __main__ - INFO - 发现: wallets (critical) at tests/fake_drive\Users\test_user\AppData\Roaming\Electrum\wallets
+2026-05-12 19:17:12,538 - __main__ - INFO - 发现: wallet.dat (critical) at tests/fake_drive\wallet.dat
+2026-05-12 19:17:12,538 - __main__ - INFO - 扫描完成 - 文件数: 9, 跳过: 0, 错误: 0
+2026-05-12 19:17:12,539 - __main__ - INFO - 干运行模式：跳过迁移计划生成
+2026-05-12 19:17:12,539 - __main__ - INFO - 报告最终化 - 发现 9 个文件
+2026-05-12 19:17:12,540 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_report.json
+2026-05-12 19:17:12,540 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_report.json
+2026-05-12 19:17:12,540 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_report.html
+2026-05-12 19:17:12,540 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_report.html
+2026-05-12 19:17:12,540 - __main__ - INFO - 扫描流程完成
+2026-05-12 19:17:12,540 - __main__ - INFO - ============================================================
+2026-05-12 21:00:23,158 - __main__ - INFO - ============================================================
+2026-05-12 21:00:23,159 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-12 21:00:23,159 - __main__ - INFO - ============================================================
+2026-05-12 21:00:23,159 - __main__ - INFO - 🔄 干运行模式 - 仅列出文件，不执行备份
+2026-05-12 21:00:23,160 - __main__ - INFO - 恢复目录: ./recovered_wallets
+2026-05-12 21:00:23,160 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-12 21:00:23,160 - __main__ - INFO - 扫描指定路径: tests/test_extra_coins
+2026-05-12 21:00:23,160 - __main__ - INFO - 开始扫描路径: tests/test_extra_coins
+2026-05-12 21:00:23,161 - __main__ - INFO - 开始扫描: tests/test_extra_coins
+2026-05-12 21:00:23,162 - __main__ - INFO - 发现: keystore_UTC--2026-05-12.json (high) at tests/test_extra_coins\keystore_UTC--2026-05-12.json
+2026-05-12 21:00:23,163 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat
+2026-05-12 21:00:23,164 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat
+2026-05-12 21:00:23,164 - __main__ - INFO - 扫描完成 - 文件数: 6, 跳过: 0, 错误: 0
+2026-05-12 21:00:23,164 - __main__ - INFO - 干运行模式：跳过迁移计划生成
+2026-05-12 21:00:23,164 - __main__ - INFO - 报告最终化 - 发现 3 个文件
+2026-05-12 21:00:23,165 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_report.json
+2026-05-12 21:00:23,166 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_report.json
+2026-05-12 21:00:23,166 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_report.html
+2026-05-12 21:00:23,166 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_report.html
+2026-05-12 21:00:23,166 - __main__ - INFO - 扫描流程完成
+2026-05-12 21:00:23,166 - __main__ - INFO - ============================================================
+2026-05-12 21:00:57,677 - __main__ - INFO - ============================================================
+2026-05-12 21:00:57,677 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-12 21:00:57,677 - __main__ - INFO - ============================================================
+2026-05-12 21:00:57,677 - __main__ - INFO - 🔄 干运行模式 - 仅列出文件，不执行备份
+2026-05-12 21:00:57,678 - __main__ - INFO - 恢复目录: ./recovered_wallets
+2026-05-12 21:00:57,678 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-12 21:00:57,678 - __main__ - INFO - 扫描指定路径: tests/test_extra_coins
+2026-05-12 21:00:57,679 - __main__ - INFO - 开始扫描路径: tests/test_extra_coins
+2026-05-12 21:00:57,679 - __main__ - INFO - 开始扫描: tests/test_extra_coins
+2026-05-12 21:00:57,680 - __main__ - INFO - 发现: keystore_UTC--2026-05-12.json (high) at tests/test_extra_coins\keystore_UTC--2026-05-12.json
+2026-05-12 21:00:57,682 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat
+2026-05-12 21:00:57,682 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat
+2026-05-12 21:00:57,683 - __main__ - INFO - 扫描完成 - 文件数: 6, 跳过: 0, 错误: 0
+2026-05-12 21:00:57,683 - __main__ - INFO - 干运行模式：跳过迁移计划生成
+2026-05-12 21:00:57,683 - __main__ - INFO - 报告最终化 - 发现 3 个文件
+2026-05-12 21:00:57,684 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_report.json
+2026-05-12 21:00:57,684 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_report.json
+2026-05-12 21:00:57,684 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_report.html
+2026-05-12 21:00:57,684 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_report.html
+2026-05-12 21:00:57,685 - __main__ - INFO - 扫描流程完成
+2026-05-12 21:00:57,685 - __main__ - INFO - ============================================================
+2026-05-12 21:01:55,789 - __main__ - INFO - ============================================================
+2026-05-12 21:01:55,789 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-12 21:01:55,789 - __main__ - INFO - ============================================================
+2026-05-12 21:01:55,790 - __main__ - INFO - 🔄 干运行模式 - 仅列出文件，不执行备份
+2026-05-12 21:01:55,790 - __main__ - INFO - 恢复目录: ./recovered_wallets
+2026-05-12 21:01:55,790 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-12 21:01:55,791 - __main__ - INFO - 扫描指定路径: tests/test_extra_coins
+2026-05-12 21:01:55,791 - __main__ - INFO - 开始扫描路径: tests/test_extra_coins
+2026-05-12 21:01:55,791 - __main__ - INFO - 开始扫描: tests/test_extra_coins
+2026-05-12 21:01:55,796 - __main__ - INFO - 发现: keystore_UTC--2026-05-12.json (high) at tests/test_extra_coins\keystore_UTC--2026-05-12.json
+2026-05-12 21:01:55,797 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat
+2026-05-12 21:01:55,798 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat
+2026-05-12 21:01:55,798 - __main__ - INFO - 扫描完成 - 文件数: 6, 跳过: 0, 错误: 0
+2026-05-12 21:01:55,798 - __main__ - INFO - 干运行模式：跳过迁移计划生成
+2026-05-12 21:01:55,798 - __main__ - INFO - 报告最终化 - 发现 3 个文件
+2026-05-12 21:01:55,799 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_report.json
+2026-05-12 21:01:55,799 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_report.json
+2026-05-12 21:01:55,799 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_report.html
+2026-05-12 21:01:55,799 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_report.html
+2026-05-12 21:01:55,800 - __main__ - INFO - 扫描流程完成
+2026-05-12 21:01:55,800 - __main__ - INFO - ============================================================
+2026-05-12 21:02:39,307 - __main__ - INFO - ============================================================
+2026-05-12 21:02:39,307 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-12 21:02:39,307 - __main__ - INFO - ============================================================
+2026-05-12 21:02:39,307 - __main__ - INFO - 🔄 干运行模式 - 仅列出文件，不执行备份
+2026-05-12 21:02:39,308 - __main__ - INFO - 恢复目录: ./recovered_wallets
+2026-05-12 21:02:39,308 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-12 21:02:39,308 - __main__ - INFO - 扫描指定路径: tests/test_extra_coins
+2026-05-12 21:02:39,309 - __main__ - INFO - 开始扫描路径: tests/test_extra_coins
+2026-05-12 21:02:39,309 - __main__ - INFO - 开始扫描: tests/test_extra_coins
+2026-05-12 21:02:39,313 - __main__ - INFO - 发现: keystore_UTC--2026-05-12.json (high) at tests/test_extra_coins\keystore_UTC--2026-05-12.json
+2026-05-12 21:02:39,314 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat
+2026-05-12 21:02:39,314 - __main__ - INFO - 发现: wallet.dat (critical) at tests/test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat
+2026-05-12 21:02:39,315 - __main__ - INFO - 扫描完成 - 文件数: 6, 跳过: 0, 错误: 0
+2026-05-12 21:02:39,315 - __main__ - INFO - 干运行模式：跳过迁移计划生成
+2026-05-12 21:02:39,315 - __main__ - INFO - 报告最终化 - 发现 3 个文件
+2026-05-12 21:02:39,316 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_report.json
+2026-05-12 21:02:39,316 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_report.json
+2026-05-12 21:02:39,317 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_report.html
+2026-05-12 21:02:39,317 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_report.html
+2026-05-12 21:02:39,318 - __main__ - INFO - 扫描流程完成
+2026-05-12 21:02:39,318 - __main__ - INFO - ============================================================

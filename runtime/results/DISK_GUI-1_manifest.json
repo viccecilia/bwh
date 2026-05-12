@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "scan_date": "2026-05-11T14:33:17.871247",
+  "backup_records": [],
+  "summary": {
+    "total_found": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total_size_bytes": 0,
+    "total_size_mb": 0.0,
+    "scanned_files": 3314,
+    "skipped_files": 1,
+    "errors": 0
+  }
+}

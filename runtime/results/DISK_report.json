@@ -1,0 +1,68 @@
+{
+  "scan_info": {
+    "start_time": "2026-05-12T21:02:39.308154",
+    "scan_mode": "fast",
+    "drives_scanned": []
+  },
+  "statistics": {
+    "total_findings": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "medium_count": 0,
+    "low_count": 0,
+    "total_size_bytes": 342,
+    "total_size_mb": 0.0,
+    "scan_complete_time": "2026-05-12T21:02:39.315409"
+  },
+  "findings": [
+    {
+      "filename": "keystore_UTC--2026-05-12.json",
+      "filepath": "tests/test_extra_coins\\keystore_UTC--2026-05-12.json",
+      "file_size_bytes": 135,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Ethereum Keystore",
+      "found_time": "2026-05-12T21:02:39.313421",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "tests/test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+      "file_size_bytes": 104,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Dogecoin Core",
+      "found_time": "2026-05-12T21:02:39.314418",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "tests/test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+      "file_size_bytes": 103,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Litecoin Core",
+      "found_time": "2026-05-12T21:02:39.314418",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    }
+  ],
+  "backup_info": {
+    "backed_up_count": 0,
+    "backup_records": [],
+    "recovery_dir": "./recovered_wallets"
+  }
+}

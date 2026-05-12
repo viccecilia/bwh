@@ -1,0 +1,20 @@
+2026-05-11 20:55:55,580 - __main__ - INFO - ============================================================
+2026-05-11 20:55:55,581 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-11 20:55:55,581 - __main__ - INFO - ============================================================
+2026-05-11 20:55:55,581 - __main__ - INFO - 硬盘标识: DISK-001
+2026-05-11 20:55:55,581 - __main__ - INFO - 恢复目录: D:\WalletRecovery\DISK-001
+2026-05-11 20:55:55,581 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-11 20:56:01,995 - __main__ - INFO - 用户已确认，开始扫描 (stealth)
+2026-05-11 20:56:01,996 - __main__ - INFO - 扫描指定路径: E:\
+2026-05-11 20:56:01,996 - __main__ - INFO - 开始扫描路径: E:\
+2026-05-11 20:56:01,996 - __main__ - INFO - 开始扫描: E:\
+2026-05-11 20:56:05,992 - __main__ - WARNING - 无法访问目录 E:\System Volume Information: [WinError 5] 拒绝访问。: 'E:\\System Volume Information'
+2026-05-11 20:56:06,303 - __main__ - INFO - 扫描完成 - 文件数: 3314, 跳过: 1, 错误: 0
+2026-05-11 20:56:06,304 - __main__ - INFO - 报告最终化 - 发现 0 个文件
+2026-05-11 20:56:06,304 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_DISK-001_report.json
+2026-05-11 20:56:06,304 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_DISK-001_report.json
+2026-05-11 20:56:06,304 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_DISK-001_report.html
+2026-05-11 20:56:06,304 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_DISK-001_report.html
+2026-05-11 20:56:06,305 - __main__ - INFO - 清单已保存: ./runtime/results\DISK_DISK-001_manifest.json
+2026-05-11 20:56:06,305 - __main__ - INFO - 扫描流程完成
+2026-05-11 20:56:06,305 - __main__ - INFO - ============================================================

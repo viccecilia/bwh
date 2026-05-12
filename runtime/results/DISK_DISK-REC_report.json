@@ -1,0 +1,252 @@
+{
+  "scan_info": {
+    "start_time": "2026-05-11T20:35:36.642159",
+    "scan_mode": "fast",
+    "drives_scanned": []
+  },
+  "statistics": {
+    "total_findings": 9,
+    "critical_count": 6,
+    "high_count": 3,
+    "medium_count": 0,
+    "low_count": 0,
+    "total_size_bytes": 827,
+    "total_size_mb": 0.0,
+    "scan_complete_time": "2026-05-11T20:35:36.675071"
+  },
+  "findings": [
+    {
+      "filename": "backup.aes",
+      "filepath": "tests/fake_drive\\backup.aes",
+      "file_size_bytes": 108,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Encrypted Backups",
+      "found_time": "2026-05-11T20:35:36.644153",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "bitcoin.conf",
+      "filepath": "tests/fake_drive\\bitcoin.conf",
+      "file_size_bytes": 107,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Bitcoin Configuration",
+      "found_time": "2026-05-11T20:35:36.644153",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "default_wallet.wallet",
+      "filepath": "tests/fake_drive\\default_wallet.wallet",
+      "file_size_bytes": 81,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Electrum",
+      "found_time": "2026-05-11T20:35:36.644153",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallet.key",
+      "filepath": "tests/fake_drive\\MultiBit\\wallet.key",
+      "file_size_bytes": 69,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "MultiBit",
+      "found_time": "2026-05-11T20:35:36.645151",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "privatekey.txt",
+      "filepath": "tests/fake_drive\\privatekey.txt",
+      "file_size_bytes": 158,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Private Key Files",
+      "found_time": "2026-05-11T20:35:36.645151",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "seed_backup.txt",
+      "filepath": "tests/fake_drive\\seed_backup.txt",
+      "file_size_bytes": 233,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Seed/Mnemonic Backups",
+      "found_time": "2026-05-11T20:35:36.645151",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Bitcoin\\wallet.dat",
+      "file_size_bytes": 23,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Bitcoin Core",
+      "found_time": "2026-05-11T20:35:36.647145",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallets",
+      "filepath": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Electrum\\wallets",
+      "file_size_bytes": 27,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Electrum",
+      "found_time": "2026-05-11T20:35:36.649142",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "tests/fake_drive\\wallet.dat",
+      "file_size_bytes": 21,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Bitcoin Core",
+      "found_time": "2026-05-11T20:35:36.649142",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    }
+  ],
+  "backup_info": {
+    "backed_up_count": 9,
+    "backup_records": [
+      {
+        "source_path": "tests/fake_drive\\backup.aes",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive\\backup.aes",
+        "file_size": 108,
+        "sha256": "77ecd5b37949e626e2756b4296cfa088c5dc8baf6ae32b23c638468ecdb54c16",
+        "backup_time": "2026-05-11T20:35:36.652131",
+        "filename": "backup.aes",
+        "risk_level": "high",
+        "wallet_type": "Encrypted Backups"
+      },
+      {
+        "source_path": "tests/fake_drive\\bitcoin.conf",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive\\bitcoin.conf",
+        "file_size": 107,
+        "sha256": "b914e377f31e1e09a77d0db88401eed5b11b95311e339ee0f1c584471f4c0991",
+        "backup_time": "2026-05-11T20:35:36.655124",
+        "filename": "bitcoin.conf",
+        "risk_level": "high",
+        "wallet_type": "Bitcoin Configuration"
+      },
+      {
+        "source_path": "tests/fake_drive\\default_wallet.wallet",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive\\default_wallet.wallet",
+        "file_size": 81,
+        "sha256": "39a47484069171e5c82892b20c7e927b20a436b3cead88ee6de33e210fdc964b",
+        "backup_time": "2026-05-11T20:35:36.657118",
+        "filename": "default_wallet.wallet",
+        "risk_level": "critical",
+        "wallet_type": "Electrum"
+      },
+      {
+        "source_path": "tests/fake_drive\\MultiBit\\wallet.key",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive_MultiBit\\wallet.key",
+        "file_size": 69,
+        "sha256": "9caaf78c7aae0a640df6cf37c26ec12fab504a420400df96b709bda4c0720273",
+        "backup_time": "2026-05-11T20:35:36.659113",
+        "filename": "wallet.key",
+        "risk_level": "critical",
+        "wallet_type": "MultiBit"
+      },
+      {
+        "source_path": "tests/fake_drive\\privatekey.txt",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive\\privatekey.txt",
+        "file_size": 158,
+        "sha256": "995d45a47460b50a64912b28bce1089b4242f16ec5a925c832eb850c2cc81b1e",
+        "backup_time": "2026-05-11T20:35:36.661108",
+        "filename": "privatekey.txt",
+        "risk_level": "critical",
+        "wallet_type": "Private Key Files"
+      },
+      {
+        "source_path": "tests/fake_drive\\seed_backup.txt",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive\\seed_backup.txt",
+        "file_size": 233,
+        "sha256": "9cb18cb60f0e712dd4e8453be607adbd5d0da0176d5ef30d5ee302d66001ec8d",
+        "backup_time": "2026-05-11T20:35:36.663102",
+        "filename": "seed_backup.txt",
+        "risk_level": "high",
+        "wallet_type": "Seed/Mnemonic Backups"
+      },
+      {
+        "source_path": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Bitcoin\\wallet.dat",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive_Users_test_user_AppData_Roaming_Bitcoin\\wallet.dat",
+        "file_size": 23,
+        "sha256": "fd556eae6072cef111211bd2870c9428b225e3a2fb4cf07974b6565a418c66f2",
+        "backup_time": "2026-05-11T20:35:36.667092",
+        "filename": "wallet.dat",
+        "risk_level": "critical",
+        "wallet_type": "Bitcoin Core"
+      },
+      {
+        "source_path": "tests/fake_drive\\Users\\test_user\\AppData\\Roaming\\Electrum\\wallets",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive_Users_test_user_AppData_Roaming_Electrum\\wallets",
+        "file_size": 27,
+        "sha256": "58995fa68cbe4c007d4d7a8a03f983380e14622146d0debcdd423aaefca5bbf1",
+        "backup_time": "2026-05-11T20:35:36.669086",
+        "filename": "wallets",
+        "risk_level": "critical",
+        "wallet_type": "Electrum"
+      },
+      {
+        "source_path": "tests/fake_drive\\wallet.dat",
+        "target_path": "D:\\WalletRecovery\\DISK-REC\\tests/fake_drive_20260511_203536\\tests/fake_drive\\wallet.dat",
+        "file_size": 21,
+        "sha256": "194650b2c329e466c30d406cb72fde561b4d151af1e6f1149c511124338f110d",
+        "backup_time": "2026-05-11T20:35:36.672078",
+        "filename": "wallet.dat",
+        "risk_level": "critical",
+        "wallet_type": "Bitcoin Core"
+      }
+    ],
+    "recovery_dir": "D:\\WalletRecovery\\DISK-REC",
+    "total_backed_up": 9,
+    "total_size_bytes": 827,
+    "total_size_mb": 0.0,
+    "critical_files": 6,
+    "high_files": 3
+  }
+}
