@@ -1,0 +1,39 @@
+2026-05-14 18:29:18,428 - __main__ - INFO - ============================================================
+2026-05-14 18:29:18,428 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-14 18:29:18,429 - __main__ - INFO - ============================================================
+2026-05-14 18:29:18,429 - __main__ - INFO - 硬盘标识: DISK-R011
+2026-05-14 18:29:18,429 - __main__ - INFO - 恢复目录: .\recovered_wallets\DISK-R011
+2026-05-14 18:29:18,429 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-14 18:29:18,430 - __main__ - INFO - 扫描指定路径: d:\Daitora\bwh\tests\test_extra_coins
+2026-05-14 18:29:18,430 - __main__ - INFO - 开始扫描路径: d:\Daitora\bwh\tests\test_extra_coins
+2026-05-14 18:29:18,430 - __main__ - INFO - 开始扫描: d:\Daitora\bwh\tests\test_extra_coins
+2026-05-14 18:29:18,435 - __main__ - INFO - 发现: keystore_UTC--2026-05-12.json (high) at d:\Daitora\bwh\tests\test_extra_coins\keystore_UTC--2026-05-12.json
+2026-05-14 18:29:18,436 - __main__ - INFO - 发现: wallet.dat (critical) at d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat
+2026-05-14 18:29:18,437 - __main__ - INFO - 发现: wallet.dat (critical) at d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat
+2026-05-14 18:29:18,437 - __main__ - INFO - 扫描完成 - 文件数: 6, 跳过: 0, 错误: 0
+2026-05-14 18:29:18,440 - __main__ - INFO - 已复制（非剪切）: d:\Daitora\bwh\tests\test_extra_coins\keystore_UTC--2026-05-12.json -> d:_Daitora_bwh_tests_test_extra_coins\keystore_UTC--2026-05-12_1.json
+2026-05-14 18:29:18,442 - __main__ - INFO - 备份记录已创建: keystore_UTC--2026-05-12.json
+2026-05-14 18:29:18,444 - __main__ - INFO - 已复制（非剪切）: d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat -> d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Dogecoin\wallet_1.dat
+2026-05-14 18:29:18,445 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-14 18:29:18,447 - __main__ - INFO - 已复制（非剪切）: d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat -> d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Litecoin\wallet_1.dat
+2026-05-14 18:29:18,448 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-14 18:29:18,448 - __main__ - INFO - 备份完成: 成功 3, 失败 0
+2026-05-14 18:29:18,449 - __main__ - INFO - 添加钱包计划: keystore_UTC--2026-05-12.json
+2026-05-14 18:29:18,449 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-14 18:29:18,449 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-14 18:29:18,449 - __main__ - INFO - 迁移计划最终化 - 3 个钱包
+2026-05-14 18:29:18,450 - __main__ - INFO - 迁移计划已保存: ./runtime/results\DISK_DISK-R011_migration_plan.json
+2026-05-14 18:29:18,450 - __main__ - INFO - 存在需要人工核实的钱包，已通知前端进行人工确认
+2026-05-14 18:29:18,457 - __main__ - INFO - 为 2 个 wallet.dat 生成归集记录并更新报表
+2026-05-14 18:29:18,458 - __main__ - INFO - 报告最终化 - 发现 3 个文件
+2026-05-14 18:29:18,458 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_DISK-R011_report.json
+2026-05-14 18:29:18,459 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_DISK-R011_report.json
+2026-05-14 18:29:18,459 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_DISK-R011_report.html
+2026-05-14 18:29:18,459 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_DISK-R011_report.html
+2026-05-14 18:29:18,461 - __main__ - ERROR - 生成离线归集报告失败: f-string: f-string: unmatched '(' (consolidation_report_builder.py, line 104)
+2026-05-14 18:29:18,462 - __main__ - INFO - 清单已保存: ./runtime/results\DISK_DISK-R011_manifest.json
+2026-05-14 18:29:18,462 - __main__ - INFO - 病毒/风险提示已记录: ./runtime/results\DISK_DISK-R011_virus_alert.log
+2026-05-14 18:29:18,465 - __main__ - WARNING - 目标路径复制权限被拒绝，稍后尝试从 recovery_dir 查找: [Errno 13] Permission denied: './runtime/results\\DISK-R011_recovery_package_20260514_182918\\wallet.dat_critical\\wallet_1.dat'
+2026-05-14 18:29:18,467 - __main__ - INFO - 已生成 recovery_package: ./runtime/results\DISK-R011_recovery_package_20260514_182918
+2026-05-14 18:29:18,467 - __main__ - INFO - 扫描流程完成
+2026-05-14 18:29:18,468 - __main__ - INFO - ============================================================

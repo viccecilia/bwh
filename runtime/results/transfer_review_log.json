@@ -1,0 +1,62 @@
+[
+  {
+    "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+    "target_address": "",
+    "balance": "UNKNOWN (需离线验证)",
+    "fee_estimate": "UNKNOWN",
+    "expected_amount": "UNKNOWN",
+    "status": "awaiting_manual_confirmation",
+    "note": "自动生成的人工归集申请",
+    "recorded_time": "2026-05-13T09:58:26.801257"
+  },
+  {
+    "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+    "target_address": "",
+    "balance": "UNKNOWN (需离线验证)",
+    "fee_estimate": "UNKNOWN",
+    "expected_amount": "UNKNOWN",
+    "status": "awaiting_manual_confirmation",
+    "note": "自动生成的人工归集申请",
+    "recorded_time": "2026-05-13T09:58:26.802254"
+  },
+  {
+    "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+    "target_address": "",
+    "balance": "UNKNOWN (需离线验证)",
+    "fee_estimate": "UNKNOWN",
+    "expected_amount": "UNKNOWN",
+    "status": "awaiting_manual_confirmation",
+    "note": "自动生成的人工归集申请",
+    "recorded_time": "2026-05-14T18:29:18.453483"
+  },
+  {
+    "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+    "target_address": "",
+    "balance": "UNKNOWN (需离线验证)",
+    "fee_estimate": "UNKNOWN",
+    "expected_amount": "UNKNOWN",
+    "status": "awaiting_manual_confirmation",
+    "note": "自动生成的人工归集申请",
+    "recorded_time": "2026-05-14T18:29:18.456480"
+  },
+  {
+    "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+    "target_address": "",
+    "balance": "UNKNOWN (需离线验证)",
+    "fee_estimate": "UNKNOWN",
+    "expected_amount": "UNKNOWN",
+    "status": "awaiting_manual_confirmation",
+    "note": "自动生成的人工归集申请",
+    "recorded_time": "2026-05-14T18:30:16.323824"
+  },
+  {
+    "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+    "target_address": "",
+    "balance": "UNKNOWN (需离线验证)",
+    "fee_estimate": "UNKNOWN",
+    "expected_amount": "UNKNOWN",
+    "status": "awaiting_manual_confirmation",
+    "note": "自动生成的人工归集申请",
+    "recorded_time": "2026-05-14T18:30:16.324817"
+  }
+]

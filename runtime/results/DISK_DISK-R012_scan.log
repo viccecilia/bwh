@@ -1,0 +1,39 @@
+2026-05-14 18:30:16,301 - __main__ - INFO - ============================================================
+2026-05-14 18:30:16,302 - __main__ - INFO - 硬盘修复 v1 R002 启动
+2026-05-14 18:30:16,302 - __main__ - INFO - ============================================================
+2026-05-14 18:30:16,302 - __main__ - INFO - 硬盘标识: DISK-R012
+2026-05-14 18:30:16,304 - __main__ - INFO - 恢复目录: .\recovered_wallets\DISK-R012
+2026-05-14 18:30:16,304 - __main__ - INFO - 结果目录: ./runtime/results
+2026-05-14 18:30:16,305 - __main__ - INFO - 扫描指定路径: d:\Daitora\bwh\tests\test_extra_coins
+2026-05-14 18:30:16,305 - __main__ - INFO - 开始扫描路径: d:\Daitora\bwh\tests\test_extra_coins
+2026-05-14 18:30:16,305 - __main__ - INFO - 开始扫描: d:\Daitora\bwh\tests\test_extra_coins
+2026-05-14 18:30:16,310 - __main__ - INFO - 发现: keystore_UTC--2026-05-12.json (high) at d:\Daitora\bwh\tests\test_extra_coins\keystore_UTC--2026-05-12.json
+2026-05-14 18:30:16,311 - __main__ - INFO - 发现: wallet.dat (critical) at d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat
+2026-05-14 18:30:16,311 - __main__ - INFO - 发现: wallet.dat (critical) at d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat
+2026-05-14 18:30:16,312 - __main__ - INFO - 扫描完成 - 文件数: 6, 跳过: 0, 错误: 0
+2026-05-14 18:30:16,313 - __main__ - INFO - 已复制（非剪切）: d:\Daitora\bwh\tests\test_extra_coins\keystore_UTC--2026-05-12.json -> d:_Daitora_bwh_tests_test_extra_coins\keystore_UTC--2026-05-12_2.json
+2026-05-14 18:30:16,314 - __main__ - INFO - 备份记录已创建: keystore_UTC--2026-05-12.json
+2026-05-14 18:30:16,315 - __main__ - INFO - 已复制（非剪切）: d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat -> d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Dogecoin\wallet_2.dat
+2026-05-14 18:30:16,316 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-14 18:30:16,318 - __main__ - INFO - 已复制（非剪切）: d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat -> d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Litecoin\wallet_2.dat
+2026-05-14 18:30:16,318 - __main__ - INFO - 备份记录已创建: wallet.dat
+2026-05-14 18:30:16,318 - __main__ - INFO - 备份完成: 成功 3, 失败 0
+2026-05-14 18:30:16,320 - __main__ - INFO - 添加钱包计划: keystore_UTC--2026-05-12.json
+2026-05-14 18:30:16,320 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-14 18:30:16,320 - __main__ - INFO - 添加钱包计划: wallet.dat
+2026-05-14 18:30:16,320 - __main__ - INFO - 迁移计划最终化 - 3 个钱包
+2026-05-14 18:30:16,321 - __main__ - INFO - 迁移计划已保存: ./runtime/results\DISK_DISK-R012_migration_plan.json
+2026-05-14 18:30:16,322 - __main__ - INFO - 存在需要人工核实的钱包，已通知前端进行人工确认
+2026-05-14 18:30:16,324 - __main__ - INFO - 为 2 个 wallet.dat 生成归集记录并更新报表
+2026-05-14 18:30:16,325 - __main__ - INFO - 报告最终化 - 发现 3 个文件
+2026-05-14 18:30:16,325 - __main__ - INFO - JSON 报告已生成: ./runtime/results\DISK_DISK-R012_report.json
+2026-05-14 18:30:16,326 - __main__ - INFO - ✅ JSON 报告: ./runtime/results\DISK_DISK-R012_report.json
+2026-05-14 18:30:16,327 - __main__ - INFO - HTML 报告已生成: ./runtime/results\DISK_DISK-R012_report.html
+2026-05-14 18:30:16,327 - __main__ - INFO - ✅ HTML 报告: ./runtime/results\DISK_DISK-R012_report.html
+2026-05-14 18:30:16,337 - __main__ - INFO - ✅ 离线归集报告: ./runtime/results\consolidation_report.html
+2026-05-14 18:30:16,338 - __main__ - INFO - 清单已保存: ./runtime/results\DISK_DISK-R012_manifest.json
+2026-05-14 18:30:16,339 - __main__ - INFO - 病毒/风险提示已记录: ./runtime/results\DISK_DISK-R012_virus_alert.log
+2026-05-14 18:30:16,341 - __main__ - WARNING - 目标路径复制权限被拒绝，稍后尝试从 recovery_dir 查找: [Errno 13] Permission denied: './runtime/results\\DISK-R012_recovery_package_20260514_183016\\wallet.dat_critical\\wallet_2.dat'
+2026-05-14 18:30:16,343 - __main__ - INFO - 已生成 recovery_package: ./runtime/results\DISK-R012_recovery_package_20260514_183016
+2026-05-14 18:30:16,343 - __main__ - INFO - 扫描流程完成
+2026-05-14 18:30:16,344 - __main__ - INFO - ============================================================

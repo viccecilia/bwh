@@ -1,0 +1,115 @@
+{
+  "version": "1.0",
+  "generated_time": "2026-05-14T18:30:16.305340",
+  "security_notes": [
+    "⚠️ 此计划仅用于建议，所有操作需要手动审查",
+    "⚠️ 不要在互联网连接的设备上打开私钥",
+    "⚠️ 建议使用冷钱包或硬件钱包",
+    "⚠️ 自动广播已禁用（需要手动验证）",
+    "⚠️ 自动转账已禁用（需要手动确认）"
+  ],
+  "wallets": [
+    {
+      "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+      "filename": "wallet.dat",
+      "wallet_type": "Dogecoin Core",
+      "risk_level": "critical",
+      "file_size_bytes": 104,
+      "discovered_time": "2026-05-14T18:30:16.311323",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 识别钱包文件格式",
+        "2. 选择适当的恢复工具",
+        "3. 在离线设备上执行恢复",
+        "4. 验证地址和余额",
+        "5. 计划后续的资金转移"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": false
+    },
+    {
+      "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+      "filename": "wallet.dat",
+      "wallet_type": "Litecoin Core",
+      "risk_level": "critical",
+      "file_size_bytes": 103,
+      "discovered_time": "2026-05-14T18:30:16.311323",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 0,
+      "recovery_steps": [
+        "1. 识别钱包文件格式",
+        "2. 选择适当的恢复工具",
+        "3. 在离线设备上执行恢复",
+        "4. 验证地址和余额",
+        "5. 计划后续的资金转移"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": false
+    },
+    {
+      "wallet_file": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\keystore_UTC--2026-05-12.json",
+      "filename": "keystore_UTC--2026-05-12.json",
+      "wallet_type": "Ethereum Keystore",
+      "risk_level": "high",
+      "file_size_bytes": 135,
+      "discovered_time": "2026-05-14T18:30:16.309328",
+      "target_btc_address": "MANUAL_REVIEW_REQUIRED",
+      "action": "manual_review_required",
+      "maybe_valid": true,
+      "priority": 1,
+      "recovery_steps": [
+        "1. 识别钱包文件格式",
+        "2. 选择适当的恢复工具",
+        "3. 在离线设备上执行恢复",
+        "4. 验证地址和余额",
+        "5. 计划后续的资金转移"
+      ],
+      "notes": "",
+      "auto_broadcast": false,
+      "auto_transfer": false,
+      "requires_password": false
+    }
+  ],
+  "next_steps": [
+    {
+      "priority": 0,
+      "step": "审查扫描报告",
+      "timestamp": "2026-05-14T18:30:16.320803"
+    },
+    {
+      "priority": 1,
+      "step": "在离线设备上验证备份文件",
+      "timestamp": "2026-05-14T18:30:16.320803"
+    },
+    {
+      "priority": 2,
+      "step": "根据钱包类型选择恢复工具",
+      "timestamp": "2026-05-14T18:30:16.320803"
+    },
+    {
+      "priority": 3,
+      "step": "在冷环境中执行恢复",
+      "timestamp": "2026-05-14T18:30:16.320803"
+    },
+    {
+      "priority": 4,
+      "step": "验证恢复的地址和余额",
+      "timestamp": "2026-05-14T18:30:16.320803"
+    }
+  ],
+  "summary": {
+    "total_wallets": 3,
+    "critical_wallets": 2,
+    "high_risk_wallets": 1,
+    "requires_password": 0
+  }
+}

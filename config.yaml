@@ -74,6 +74,18 @@ migration:
   auto_broadcast: false
   # 自动转账 (禁用)
   auto_transfer: false
+  # 默认归集目标地址（可由 CLI --target-address 覆盖）
+  destination_address: ''
+  # 费用速率 (sat/vByte) 预设，用于估算手续费
+  fee_rate_sat_vb: 1
+  # dust 阈值（sat）低于此值不作为转账输出
+  dust_threshold_sat: 294
+  # 是否仅生成报表（不进行自动转账）
+  report_only: true
+  # 是否在配置中默认开启 dry_run（CLI --dry-run 可覆盖）
+  dry_run: false
+  # 是否要求人工确认归集（默认开启，必须人工点击确认）
+  require_manual_confirm: true
 
 # 安全配置
 security:

@@ -353,6 +353,33 @@ def main():
                 logger.info('存在需要人工核实的钱包，已通知前端进行人工确认')
         except Exception:
             pass
+
+        # 处理“人工确认归集模式”：记录待确认的钱包到 transfer_review_log.json 并生成 consolidation 报表
+        try:
+            mig_conf = config.get('migration', {})
+            require_manual = bool(mig_conf.get('require_manual_confirm', True))
+            dest_addr = args.target_address or mig_conf.get('destination_address') or ''
+            # 只处理用户指定扫描路径下的钱包
+            candidates = [w for w in migration_plan_gen.plan.get('wallets', []) if w.get('filename') == 'wallet.dat']
+            if require_manual and candidates:
+                import transfer_manager
+                created = []
+                for w in candidates:
+                    # safety: only include if wallet file is under provided scan path (args.scan)
+                    wf = w.get('wallet_file') or ''
+                    if args.scan and wf and not os.path.abspath(wf).startswith(os.path.abspath(args.scan)):
+                        logger.info(f'跳过不在指定扫描路径的文件: {wf}')
+                        continue
+                    rec = transfer_manager.initiate_consolidation(results_dir, wf, dest_addr,
+                                                                 balance='UNKNOWN (需离线验证)',
+                                                                 fee_estimate='UNKNOWN',
+                                                                 expected_amount='UNKNOWN',
+                                                                 note='自动生成的人工归集申请')
+                    created.append(rec)
+                if created:
+                    logger.info(f'为 {len(created)} 个 wallet.dat 生成归集记录并更新报表')
+        except Exception as e:
+            logger.error(f'生成归集记录失败: {e}')
     elif all_scan_results and args.dry_run:
         logger.info('干运行模式：跳过迁移计划生成')
     
@@ -375,6 +402,13 @@ def main():
         html_report = os.path.join(results_dir, f'DISK{disk_suffix}_report.html')
         report_builder.generate_html_report(html_report)
         logger.info(f'✅ HTML 报告: {html_report}')
+        # 生成离线归集报告（基于 transfer_review_log.json 与 manifest）
+        try:
+            from consolidation_report_builder import build_reports
+            cr = build_reports(results_dir, manifest_file)
+            logger.info(f'✅ 离线归集报告: {cr.get("html")}')
+        except Exception as e:
+            logger.error(f'生成离线归集报告失败: {e}')
         if stealth_mode:
             print('已生成修复报告')
     

@@ -1,0 +1,7 @@
+wallet_path,wallet_type,file_size,modified_time,sha256,backup_path,destination_address,balance_btc,balance_status,estimated_fee_btc,estimated_receive_btc,fee_rate_sat_vb,status,risk_note
+d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat,Unknown,104,2026-05-12T21:00:17.215099,,,,UNKNOWN,unchecked_offline,UNKNOWN,UNKNOWN,,awaiting_manual_confirmation,自动生成的人工归集申请
+d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat,Unknown,103,2026-05-12T21:00:12.299176,,,,UNKNOWN,unchecked_offline,UNKNOWN,UNKNOWN,,awaiting_manual_confirmation,自动生成的人工归集申请
+d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat,Unknown,104,2026-05-12T21:00:17.215099,,,,UNKNOWN,unchecked_offline,UNKNOWN,UNKNOWN,,awaiting_manual_confirmation,自动生成的人工归集申请
+d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat,Unknown,103,2026-05-12T21:00:12.299176,,,,UNKNOWN,unchecked_offline,UNKNOWN,UNKNOWN,,awaiting_manual_confirmation,自动生成的人工归集申请
+d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Dogecoin\wallet.dat,Unknown,104,2026-05-12T21:00:17.215099,,,,UNKNOWN,unchecked_offline,UNKNOWN,UNKNOWN,,awaiting_manual_confirmation,自动生成的人工归集申请
+d:\Daitora\bwh\tests\test_extra_coins\Users\test_user\AppData\Roaming\Litecoin\wallet.dat,Unknown,103,2026-05-12T21:00:12.299176,,,,UNKNOWN,unchecked_offline,UNKNOWN,UNKNOWN,,awaiting_manual_confirmation,自动生成的人工归集申请

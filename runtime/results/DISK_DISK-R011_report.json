@@ -1,0 +1,104 @@
+{
+  "scan_info": {
+    "start_time": "2026-05-14T18:29:18.430545",
+    "scan_mode": "fast",
+    "drives_scanned": []
+  },
+  "statistics": {
+    "total_findings": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "medium_count": 0,
+    "low_count": 0,
+    "total_size_bytes": 342,
+    "total_size_mb": 0.0,
+    "scan_complete_time": "2026-05-14T18:29:18.458472"
+  },
+  "findings": [
+    {
+      "filename": "keystore_UTC--2026-05-12.json",
+      "filepath": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\keystore_UTC--2026-05-12.json",
+      "file_size_bytes": 135,
+      "file_size_mb": 0.0,
+      "risk_level": "high",
+      "wallet_type": "Ethereum Keystore",
+      "found_time": "2026-05-14T18:29:18.435531",
+      "suggestions": [
+        "⚠️ 重要文件 - 可能用于恢复钱包",
+        "👉 建议：妥善保管，避免泄露",
+        "👉 建议：定期备份到安全位置"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+      "file_size_bytes": 104,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Dogecoin Core",
+      "found_time": "2026-05-14T18:29:18.436529",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    },
+    {
+      "filename": "wallet.dat",
+      "filepath": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+      "file_size_bytes": 103,
+      "file_size_mb": 0.0,
+      "risk_level": "critical",
+      "wallet_type": "Litecoin Core",
+      "found_time": "2026-05-14T18:29:18.437527",
+      "suggestions": [
+        "⚠️ 关键文件 - 可能包含私钥或钱包密钥",
+        "👉 建议：安全备份到隔离设备",
+        "👉 建议：使用冷钱包离线处理",
+        "👉 建议：不要在网络连接的设备上打开"
+      ]
+    }
+  ],
+  "backup_info": {
+    "backed_up_count": 3,
+    "backup_records": [
+      {
+        "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\keystore_UTC--2026-05-12.json",
+        "target_path": "d:_Daitora_bwh_tests_test_extra_coins\\keystore_UTC--2026-05-12_1.json",
+        "file_size": 135,
+        "sha256": "6102fa10a901616b12e550b32564ee413c57717b196918a183a498b8063c500f",
+        "backup_time": "2026-05-14T18:29:18.442515",
+        "filename": "keystore_UTC--2026-05-12.json",
+        "risk_level": "high",
+        "wallet_type": "Ethereum Keystore"
+      },
+      {
+        "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+        "target_path": "d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Dogecoin\\wallet_1.dat",
+        "file_size": 104,
+        "sha256": "5addb3d0359ccf32ae9fb70a6fdd18964765608edf25aa7472ac0792ce5b2c2e",
+        "backup_time": "2026-05-14T18:29:18.445505",
+        "filename": "wallet.dat",
+        "risk_level": "critical",
+        "wallet_type": "Dogecoin Core"
+      },
+      {
+        "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+        "target_path": "d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Litecoin\\wallet_1.dat",
+        "file_size": 103,
+        "sha256": "9ae879e248cae566f5a3c69d4b769550b347d8d209b2d1ac8ca22124a1e20f93",
+        "backup_time": "2026-05-14T18:29:18.448497",
+        "filename": "wallet.dat",
+        "risk_level": "critical",
+        "wallet_type": "Litecoin Core"
+      }
+    ],
+    "recovery_dir": ".\\recovered_wallets\\DISK-R011",
+    "total_backed_up": 3,
+    "total_size_bytes": 342,
+    "total_size_mb": 0.0,
+    "critical_files": 2,
+    "high_files": 1
+  }
+}

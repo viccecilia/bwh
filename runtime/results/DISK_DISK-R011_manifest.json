@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "scan_date": "2026-05-14T18:29:18.430545",
+  "backup_records": [
+    {
+      "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\keystore_UTC--2026-05-12.json",
+      "target_path": "d:_Daitora_bwh_tests_test_extra_coins\\keystore_UTC--2026-05-12_1.json",
+      "file_size": 135,
+      "sha256": "6102fa10a901616b12e550b32564ee413c57717b196918a183a498b8063c500f",
+      "backup_time": "2026-05-14T18:29:18.442515",
+      "filename": "keystore_UTC--2026-05-12.json",
+      "risk_level": "high",
+      "wallet_type": "Ethereum Keystore"
+    },
+    {
+      "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+      "target_path": "d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Dogecoin\\wallet_1.dat",
+      "file_size": 104,
+      "sha256": "5addb3d0359ccf32ae9fb70a6fdd18964765608edf25aa7472ac0792ce5b2c2e",
+      "backup_time": "2026-05-14T18:29:18.445505",
+      "filename": "wallet.dat",
+      "risk_level": "critical",
+      "wallet_type": "Dogecoin Core"
+    },
+    {
+      "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+      "target_path": "d:_Daitora_bwh_tests_test_extra_coins_Users_test_user_AppData_Roaming_Litecoin\\wallet_1.dat",
+      "file_size": 103,
+      "sha256": "9ae879e248cae566f5a3c69d4b769550b347d8d209b2d1ac8ca22124a1e20f93",
+      "backup_time": "2026-05-14T18:29:18.448497",
+      "filename": "wallet.dat",
+      "risk_level": "critical",
+      "wallet_type": "Litecoin Core"
+    }
+  ],
+  "summary": {
+    "total_found": 3,
+    "critical": 2,
+    "high": 1,
+    "medium": 0,
+    "low": 0,
+    "total_size_bytes": 342,
+    "total_size_mb": 0.0,
+    "scanned_files": 6,
+    "skipped_files": 0,
+    "errors": 0
+  },
+  "metadata": {
+    "operation": "copy_only",
+    "recovery_dir": ".\\recovered_wallets\\DISK-R011"
+  }
+}

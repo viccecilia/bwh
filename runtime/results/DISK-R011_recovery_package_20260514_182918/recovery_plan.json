@@ -1,0 +1,34 @@
+{
+  "status": "awaiting_manual_recovery",
+  "disk_id": "DISK-R011",
+  "generated_time": "2026-05-14T18:29:18.463457",
+  "wallets": [
+    {
+      "filename": "wallet.dat",
+      "wallet_type": "Dogecoin Core",
+      "risk_level": "critical",
+      "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Dogecoin\\wallet.dat",
+      "backup_path": "wallet.dat_critical\\wallet_1.dat",
+      "sha256": "5addb3d0359ccf32ae9fb70a6fdd18964765608edf25aa7472ac0792ce5b2c2e",
+      "manual_confirmation": false
+    },
+    {
+      "filename": "wallet.dat",
+      "wallet_type": "Litecoin Core",
+      "risk_level": "critical",
+      "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\Users\\test_user\\AppData\\Roaming\\Litecoin\\wallet.dat",
+      "backup_path": null,
+      "sha256": "5addb3d0359ccf32ae9fb70a6fdd18964765608edf25aa7472ac0792ce5b2c2e",
+      "manual_confirmation": false
+    },
+    {
+      "filename": "keystore_UTC--2026-05-12.json",
+      "wallet_type": "Ethereum Keystore",
+      "risk_level": "high",
+      "source_path": "d:\\Daitora\\bwh\\tests\\test_extra_coins\\keystore_UTC--2026-05-12.json",
+      "backup_path": "keystore_UTC--2026-05-12.json_high\\keystore_UTC--2026-05-12_1.json",
+      "sha256": "6102fa10a901616b12e550b32564ee413c57717b196918a183a498b8063c500f",
+      "manual_confirmation": false
+    }
+  ]
+}

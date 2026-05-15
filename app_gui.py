@@ -47,6 +47,7 @@ class AppGUI(tk.Tk):
         self.start_btn.grid(row=3, column=1, sticky='w', pady=6)
 
         ttk.Button(frm, text='打开最近报告', command=self.open_report).grid(row=3, column=2)
+        ttk.Button(frm, text='归集汇报', command=self.open_consolidation_report).grid(row=3, column=0, padx=6)
 
         # Log output
         self.log = tk.Text(frm, height=12, width=75, state='disabled')
@@ -157,6 +158,14 @@ class AppGUI(tk.Tk):
         report = os.path.join(rd, candidates[0][1])
         webbrowser.open('file://' + os.path.abspath(report))
 
+    def open_consolidation_report(self):
+        rd = os.path.join(PROJECT_ROOT, 'runtime', 'results')
+        html = os.path.join(rd, 'consolidation_report.html')
+        if not os.path.exists(html):
+            messagebox.showinfo('未找到', '请先生成归集报告（在完成扫描后自动生成或手动刷新）')
+            return
+        webbrowser.open('file://' + os.path.abspath(html))
+
     def open_manual_details(self):
         # 打开迁移计划文件并显示详情，允许输入目标地址并生成 transfer_plan.json（仅写文件）
         rd = os.path.join(PROJECT_ROOT, 'runtime', 'results')
@@ -229,6 +238,24 @@ class AppGUI(tk.Tk):
                 with open(out_file, 'w', encoding='utf-8') as of:
                     json.dump(transfer_plan, of, ensure_ascii=False, indent=2)
                 messagebox.showinfo('已生成', f'transfer_plan.json 已生成: {out_file}')
+                # 记录归集申请并生成汇总报表（不执行任何转账）
+                try:
+                    from transfer_manager import initiate_consolidation
+                except Exception:
+                    # 兼容包名不同的情况
+                    from .transfer_manager import initiate_consolidation
+
+                # 为选中的待处理钱包创建归集记录
+                wallets_to_handle = [w for w in wallets if w.get('maybe_valid')]
+                created = []
+                for w in wallets_to_handle:
+                    rec = initiate_consolidation(rd, w.get('wallet_file'), target_var.get().strip(),
+                                                  balance='UNKNOWN (需离线验证)',
+                                                  fee_estimate='UNKNOWN',
+                                                  expected_amount='UNKNOWN',
+                                                  note='由 GUI 发起的人工归集申请')
+                    created.append(rec)
+                messagebox.showinfo('归集已记录', f'已为 {len(created)} 个钱包生成归集记录并更新报表')
                 win.destroy()
             except Exception as e:
                 messagebox.showerror('写入失败', str(e))

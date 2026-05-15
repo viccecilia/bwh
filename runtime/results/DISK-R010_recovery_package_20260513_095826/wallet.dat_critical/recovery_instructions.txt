@@ -1,0 +1,9 @@
+恢复说明（自动生成，需在离线环境人工执行）
+文件: wallet.dat
+类型: Litecoin Core
+
+安全建议:
+1) 在离线受控环境中验证备份的 SHA256。
+2) 若为 Bitcoin/Litecoin/Dogecoin wallet.dat：将备份拷贝到目标钱包数据目录并在离线模式下加载以导出 UTXO/生成 unsigned PSBT。
+3) 若为 Ethereum keystore：在离线 geth 或合适工具导入 keystore 并生成 unsigned rawtx，由受信任设备签名并在联网机广播。
+4) 不要在联网主机上直接打开私钥或助记词。
